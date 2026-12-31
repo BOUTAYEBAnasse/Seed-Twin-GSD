@@ -1,0 +1,8 @@
+# only for experiments/generate_resshift.py and generate_swinir.py
+torch>=2.1
+torchvision
+timm
+einops
+omegaconf
+loralib
+loguru

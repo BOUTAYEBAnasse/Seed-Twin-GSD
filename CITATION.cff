@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript."
+title: "Trusted Ground Sampling Distance: Reference-Free Resolution Assessment of Generative Remote Sensing Super-Resolution"
+authors:
+  - {family-names: Boutayeb, given-names: Anasse}
+  - {family-names: Lahsen-Cherif, given-names: Iyad}
+  - {family-names: El Khadimi, given-names: Ahmed}
+  - {family-names: Abbassi, given-names: Manal}
+version: "0.1.0"
+type: software
